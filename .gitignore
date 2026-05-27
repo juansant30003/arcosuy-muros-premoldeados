@@ -1,0 +1,6 @@
+# Archivos internos / desarrollo (no van al sitio publicado)
+.claude/
+.serve.ps1
+CLAUDE.md
+.deploy.ps1
+node-portable/
